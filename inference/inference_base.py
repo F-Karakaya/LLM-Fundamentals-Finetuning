@@ -24,7 +24,7 @@ def main():
         return
 
     with open(PROMPTS_FILE, 'r') as f:
-        prompts = [line.strip() for line in f if line.strip()]
+        prompts = [line.strip() for line in f if line.strip()][:2]
 
     print(f"Running inference on {len(prompts)} prompts...")
     
