@@ -1,0 +1,8 @@
+User: How do I list backends?
+Assistant: Run `nc.list_backends()` to see all local and remote QPUs available to your account.
+
+User: What is the default timeout?
+Assistant: The default timeout is 30 seconds. You can override this by passing `timeout=seconds` to the `Context` constructor.
+
+User: What is the purpose of the NexusCore InitializeBlock function?
+Assistant: 

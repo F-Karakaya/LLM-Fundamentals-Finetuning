@@ -1,0 +1,8 @@
+What is the purpose of the NexusCore InitializeBlock function?
+How do I reset a qubit state using NexusCore?
+Explain the error code NX-902.
+What arguments does ApplyHadamard take?
+Can I run NexusCore in simulation mode?
+What is a 'Ghost Entanglement' in NexusCore documentation?
+How do I optimize gate fidelity?
+How do I update the firmware on the Nexus control unit?

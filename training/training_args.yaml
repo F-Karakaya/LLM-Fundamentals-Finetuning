@@ -1,0 +1,15 @@
+output_dir: "outputs/checkpoints"
+num_train_epochs: 3
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 2.0e-4
+fp16: false
+# fp16 false for better compatibility on CPU/some windows setups if CUDA not perfect, but if user has GPU it helps.
+# I will set fp16 to true if cuda available in script, but here I'll leave it as a desired config.
+# Actually, for TinyLlama on CPU, fp16 might be slow or not supported. 
+# I'll default to float32 (fp16: false) to be safe on generic generic windows env, or let the script decide.
+# But standard is usually fp16=True for GPUs. I will set it to false here and handle it in script if needed.
+logging_steps: 1
+save_strategy: "no"
+logging_dir: "training/logs"
+optim: "adamw_torch"
